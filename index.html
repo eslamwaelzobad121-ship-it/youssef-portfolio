@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Youssef Ahmed | Computer Science Student</title>
+  <meta name="description" content="Portfolio of Youssef Ahmed Mohamed Abdullah Shahat: C++, HTML and CSS, and a Cisco Networking Academy certificate in Computer Hardware Basics.">
+  <meta name="theme-color" content="#0a1430">
+  <meta property="og:title" content="Youssef Ahmed | Computer Science Student">
+  <meta property="og:description" content="C++, HTML and CSS. Cisco certified in Computer Hardware Basics.">
+  <meta property="og:image" content="assets/youssef-portrait.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1430'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='32' text-anchor='middle' fill='%23ffc857'%3EY%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Youssef Ahmed, home">Y. Ahmed</a>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#certificate">Certificate</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-photo">
+      <img src="assets/youssef.jpg" alt="Youssef standing by the Nile railing at night, city lights reflected on the water" width="1200" height="1041" fetchpriority="high">
+    </div>
+    <div class="hero-text">
+      <p class="hero-kicker">Computer science student</p>
+      <h1>Youssef<br>Ahmed</h1>
+      <p class="lead">I write C++ and build web pages with HTML and CSS. I'm learning to turn small ideas into programs that work.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">See my GitHub</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/youssef-ahmed-b48317456" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap about">
+      <h2>About me</h2>
+      <div class="about-body">
+        <p>I'm Youssef, a computer science student. I like understanding how things work underneath, which is why I started with C++ and why I finished a Cisco course on computer hardware.</p>
+        <p>On the web side, I use HTML and CSS to build clean, responsive pages. This portfolio is one of them.</p>
+        <dl class="facts">
+          <div><dt>Full name</dt><dd>Youssef Ahmed Mohamed Abdullah Shahat</dd></div>
+          <div><dt>Languages</dt><dd>C++, HTML, CSS</dd></div>
+          <div><dt>Certificate</dt><dd>Computer Hardware Basics, Cisco Networking Academy</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section section-alt">
+    <div class="wrap">
+      <h2>What I work with</h2>
+      <ul class="skills">
+
+        <li class="skill">
+          <div class="skill-info">
+            <h3>C++</h3>
+            <p>Where I learn programming fundamentals: variables, conditions, loops, functions and how a program is structured.</p>
+          </div>
+          <pre class="code" aria-label="C++ code example"><code><span class="k">#include</span> <span class="s">&lt;iostream&gt;</span>
+
+<span class="k">int</span> <span class="f">main</span>() {
+    <span class="k">for</span> (<span class="k">int</span> i = <span class="n">1</span>; i &lt;= <span class="n">3</span>; i++) {
+        std::cout &lt;&lt; <span class="s">"Round "</span> &lt;&lt; i &lt;&lt; <span class="s">"\n"</span>;
+    }
+    <span class="k">return</span> <span class="n">0</span>;
+}</code></pre>
+        </li>
+
+        <li class="skill">
+          <div class="skill-info">
+            <h3>HTML</h3>
+            <p>I use it to give a page its structure: headings, sections, links, images and forms that make sense without styling.</p>
+          </div>
+          <pre class="code" aria-label="HTML code example"><code>&lt;<span class="k">section</span> <span class="f">id</span>=<span class="s">"about"</span>&gt;
+  &lt;<span class="k">h2</span>&gt;About me&lt;/<span class="k">h2</span>&gt;
+  &lt;<span class="k">p</span>&gt;Hello, I'm Youssef.&lt;/<span class="k">p</span>&gt;
+&lt;/<span class="k">section</span>&gt;</code></pre>
+        </li>
+
+        <li class="skill">
+          <div class="skill-info">
+            <h3>CSS</h3>
+            <p>I use it for layout, color and type, and to make a page look right on both a phone and a laptop.</p>
+          </div>
+          <pre class="code" aria-label="CSS code example"><code><span class="k">.card</span> {
+  <span class="f">display</span>: <span class="n">grid</span>;
+  <span class="f">gap</span>: <span class="n">1rem</span>;
+  <span class="f">padding</span>: <span class="n">1.5rem</span>;
+}</code></pre>
+        </li>
+
+      </ul>
+    </div>
+  </section>
+
+  <section id="certificate" class="section">
+    <div class="wrap cert">
+      <div class="cert-text">
+        <h2>Cisco certificate</h2>
+        <p class="cert-title">Computer Hardware Basics</p>
+        <p>Completed through Innovation University in the Cisco Networking Academy program. The course covers the physical parts inside a computer and how they work together.</p>
+        <dl class="facts">
+          <div><dt>Issued by</dt><dd>Cisco Networking Academy</dd></div>
+          <div><dt>Offered by</dt><dd>Innovation University</dd></div>
+          <div><dt>Instructor</dt><dd>Ahmed Salama</dd></div>
+          <div><dt>Completed</dt><dd>5 December 2026</dd></div>
+        </dl>
+      </div>
+      <button class="cert-frame" type="button" data-open-cert aria-label="Enlarge the Cisco certificate">
+        <img src="assets/cisco-computer-hardware-basics.png" alt="Cisco Networking Academy certificate awarded to Youssef Ahmed Mohamed Abdullah Shahat for completing Computer Hardware Basics, dated 05 Dec 2026" width="711" height="485" loading="lazy">
+        <span class="cert-hint">Click to enlarge</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="contact" class="section section-alt contact">
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p class="lead">I'm open to student projects, internships and learning opportunities. The fastest way to reach me is LinkedIn.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://www.linkedin.com/in/youssef-ahmed-b48317456" target="_blank" rel="noopener">Message me on LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">Browse my code on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>Youssef Ahmed Mohamed Abdullah Shahat</p>
+  <p>Built with HTML and CSS.</p>
+</footer>
+
+<dialog id="cert-dialog" aria-label="Cisco certificate">
+  <form method="dialog"><button class="close" aria-label="Close">Close</button></form>
+  <img src="assets/cisco-computer-hardware-basics.png" alt="Cisco Networking Academy certificate, Computer Hardware Basics">
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
